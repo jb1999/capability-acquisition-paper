@@ -1,0 +1,4334 @@
+{
+  "param_stats": {
+    "embed": {
+      "frobenius_norm": 342.1809387207031,
+      "spectral_norm_max": 179.39259338378906,
+      "spectral_norm_mean": 99.83108139038086,
+      "effective_rank_mean": 53.70821799914198,
+      "relative_change": 0.08037169514737022,
+      "cosine_similarity": 0.9973534941673279
+    },
+    "layer_0": {
+      "frobenius_norm": 87.97077941894531,
+      "spectral_norm_max": 7.082226276397705,
+      "spectral_norm_mean": 4.989480555057526,
+      "effective_rank_mean": 62.730921185940346,
+      "relative_change": 0.04264548101789428,
+      "cosine_similarity": 0.9990921020507812
+    },
+    "layer_1": {
+      "frobenius_norm": 106.6860122680664,
+      "spectral_norm_max": 9.297396659851074,
+      "spectral_norm_mean": 5.890399158000946,
+      "effective_rank_mean": 62.21306548196462,
+      "relative_change": 0.03885859048251702,
+      "cosine_similarity": 0.9992446899414062
+    },
+    "layer_2": {
+      "frobenius_norm": 104.89750671386719,
+      "spectral_norm_max": 12.122567176818848,
+      "spectral_norm_mean": 6.381938338279724,
+      "effective_rank_mean": 62.3774914764608,
+      "relative_change": 0.04004484442142697,
+      "cosine_similarity": 0.9991980195045471
+    },
+    "layer_3": {
+      "frobenius_norm": 100.75177764892578,
+      "spectral_norm_max": 15.821370124816895,
+      "spectral_norm_mean": 7.089172333478928,
+      "effective_rank_mean": 62.09707668756657,
+      "relative_change": 0.04046962693215383,
+      "cosine_similarity": 0.9991807341575623
+    },
+    "layer_4": {
+      "frobenius_norm": 266.94525146484375,
+      "spectral_norm_max": 13.49449348449707,
+      "spectral_norm_mean": 6.445903301239014,
+      "effective_rank_mean": 62.44724276378593,
+      "relative_change": 0.014948339322977046,
+      "cosine_similarity": 0.999889612197876
+    },
+    "layer_5": {
+      "frobenius_norm": 273.3706970214844,
+      "spectral_norm_max": 29.596342086791992,
+      "spectral_norm_mean": 10.675892055034637,
+      "effective_rank_mean": 60.701809861572336,
+      "relative_change": 0.014305278367522706,
+      "cosine_similarity": 0.9998984336853027
+    },
+    "layer_6": {
+      "frobenius_norm": 243.189208984375,
+      "spectral_norm_max": 29.4070987701416,
+      "spectral_norm_mean": 11.270705878734589,
+      "effective_rank_mean": 59.824178251504165,
+      "relative_change": 0.014904359756748557,
+      "cosine_similarity": 0.9998968839645386
+    },
+    "layer_7": {
+      "frobenius_norm": 370.21295166015625,
+      "spectral_norm_max": 72.55729675292969,
+      "spectral_norm_mean": 21.818321347236633,
+      "effective_rank_mean": 56.80394600259048,
+      "relative_change": 0.011761613954408503,
+      "cosine_similarity": 0.9999340176582336
+    },
+    "layer_8": {
+      "frobenius_norm": 468.8158874511719,
+      "spectral_norm_max": 74.65888214111328,
+      "spectral_norm_mean": 22.326212227344513,
+      "effective_rank_mean": 57.28956384262053,
+      "relative_change": 0.013798312785569207,
+      "cosine_similarity": 0.9999090433120728
+    },
+    "layer_9": {
+      "frobenius_norm": 469.32672119140625,
+      "spectral_norm_max": 81.87963104248047,
+      "spectral_norm_mean": 24.148367404937744,
+      "effective_rank_mean": 58.23468284543213,
+      "relative_change": 0.009730171931108438,
+      "cosine_similarity": 0.9999580383300781
+    },
+    "layer_10": {
+      "frobenius_norm": 671.0169677734375,
+      "spectral_norm_max": 82.21717071533203,
+      "spectral_norm_mean": 24.18025180697441,
+      "effective_rank_mean": 59.162014688992876,
+      "relative_change": 0.005780780227663258,
+      "cosine_similarity": 0.9999860525131226
+    },
+    "layer_11": {
+      "frobenius_norm": 781.001708984375,
+      "spectral_norm_max": 67.90409088134766,
+      "spectral_norm_mean": 20.775768995285034,
+      "effective_rank_mean": 60.87536898907668,
+      "relative_change": 0.004567573546378857,
+      "cosine_similarity": 0.9999902844429016
+    },
+    "ln_f": {
+      "frobenius_norm": 110.660888671875,
+      "relative_change": 0.023638715351876772,
+      "cosine_similarity": 0.9999006986618042
+    },
+    "_global": {
+      "total_norm": 1418.478759765625,
+      "param_count": 162322944,
+      "mean": -0.0002069904439849779,
+      "std": 0.11133510619401932
+    },
+    "_elapsed_sec": 2.6
+  },
+  "behavioral": {
+    "syntactic": {
+      "accuracy": 0.9811320754716981,
+      "n_correct": 52,
+      "n_total": 53,
+      "mean_logprob_diff": 2.9914873231132075,
+      "items": [
+        {
+          "prefix": "The dog",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -2.658203125,
+          "logprob_incorrect": -7.65625,
+          "logprob_diff": 4.998046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The dogs",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -2.482421875,
+          "logprob_incorrect": -7.10546875,
+          "logprob_diff": 4.623046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The cat",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -2.21875,
+          "logprob_incorrect": -7.65625,
+          "logprob_diff": 5.4375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The cats",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -1.802734375,
+          "logprob_incorrect": -6.30078125,
+          "logprob_diff": 4.498046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The key to the cabinets",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -0.8740234375,
+          "logprob_incorrect": -2.998046875,
+          "logprob_diff": 2.1240234375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The keys to the cabinet",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -1.033203125,
+          "logprob_incorrect": -4.53515625,
+          "logprob_diff": 3.501953125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The boy near the cars",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -3.24609375,
+          "logprob_incorrect": -6.55859375,
+          "logprob_diff": 3.3125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The boys near the car",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -3.689453125,
+          "logprob_incorrect": -7.9375,
+          "logprob_diff": 4.248046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The teacher of the students",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -2.7734375,
+          "logprob_incorrect": -5.2734375,
+          "logprob_diff": 2.5,
+          "is_correct": true
+        },
+        {
+          "prefix": "The teachers of the student",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -3.3515625,
+          "logprob_incorrect": -5.8515625,
+          "logprob_diff": 2.5,
+          "is_correct": true
+        },
+        {
+          "prefix": "The picture on the tables",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -2.57421875,
+          "logprob_incorrect": -5.26171875,
+          "logprob_diff": 2.6875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The pictures on the table",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -2.3515625,
+          "logprob_incorrect": -5.6640625,
+          "logprob_diff": 3.3125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The child of the workers",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -3.904296875,
+          "logprob_incorrect": -4.71875,
+          "logprob_diff": 0.814453125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The children of the worker",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -2.50390625,
+          "logprob_incorrect": -6.75390625,
+          "logprob_diff": 4.25,
+          "is_correct": true
+        },
+        {
+          "prefix": "The girl with the flowers",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -3.21875,
+          "logprob_incorrect": -6.46875,
+          "logprob_diff": 3.25,
+          "is_correct": true
+        },
+        {
+          "prefix": "The girls with the flower",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -3.771484375,
+          "logprob_incorrect": -6.3984375,
+          "logprob_diff": 2.626953125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The book on the shelves",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -3.857421875,
+          "logprob_incorrect": -6.60546875,
+          "logprob_diff": 2.748046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The books on the shelf",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -2.72265625,
+          "logprob_incorrect": -5.72265625,
+          "logprob_diff": 3.0,
+          "is_correct": true
+        },
+        {
+          "prefix": "The key to the cabinets in the room",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -0.59375,
+          "logprob_incorrect": -4.09375,
+          "logprob_diff": 3.5,
+          "is_correct": true
+        },
+        {
+          "prefix": "The keys to the cabinet in the rooms",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -1.3330078125,
+          "logprob_incorrect": -5.08203125,
+          "logprob_diff": 3.7490234375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The cat behind the dogs near the house",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -2.6328125,
+          "logprob_incorrect": -5.9453125,
+          "logprob_diff": 3.3125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The cats behind the dog near the houses",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -2.447265625,
+          "logprob_incorrect": -6.07421875,
+          "logprob_diff": 3.626953125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The dog that chased the cats",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -3.7890625,
+          "logprob_incorrect": -5.8515625,
+          "logprob_diff": 2.0625,
+          "is_correct": true
+        },
+        {
+          "prefix": "The dogs that chased the cat",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -3.85546875,
+          "logprob_incorrect": -6.29296875,
+          "logprob_diff": 2.4375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The boy who saw the girls",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -2.43359375,
+          "logprob_incorrect": -4.43359375,
+          "logprob_diff": 2.0,
+          "is_correct": true
+        },
+        {
+          "prefix": "The boys who saw the girl",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -2.853515625,
+          "logprob_incorrect": -3.416015625,
+          "logprob_diff": 0.5625,
+          "is_correct": true
+        },
+        {
+          "prefix": "The student that the teachers like",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -2.8046875,
+          "logprob_incorrect": -4.7421875,
+          "logprob_diff": 1.9375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The students that the teacher likes",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -2.81640625,
+          "logprob_incorrect": -4.62890625,
+          "logprob_diff": 1.8125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The dog and the cat",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -2.533203125,
+          "logprob_incorrect": -5.66015625,
+          "logprob_diff": 3.126953125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The boy and the girl",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -2.35546875,
+          "logprob_incorrect": -6.10546875,
+          "logprob_diff": 3.75,
+          "is_correct": true
+        },
+        {
+          "prefix": "In the room is",
+          "correct": "a",
+          "incorrect": "the",
+          "logprob_correct": -1.2744140625,
+          "logprob_incorrect": -2.3359375,
+          "logprob_diff": 1.0615234375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The painting of the flowers",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -2.12109375,
+          "logprob_incorrect": -5.05859375,
+          "logprob_diff": 2.9375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The paintings of the flower",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -4.03125,
+          "logprob_incorrect": -4.65625,
+          "logprob_diff": 0.625,
+          "is_correct": true
+        },
+        {
+          "prefix": "The result of the experiments",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -1.884765625,
+          "logprob_incorrect": -4.3828125,
+          "logprob_diff": 2.498046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The results of the experiment",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -2.326171875,
+          "logprob_incorrect": -6.38671875,
+          "logprob_diff": 4.060546875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The leader of the countries",
+          "correct": "has",
+          "incorrect": "have",
+          "logprob_correct": -3.591796875,
+          "logprob_incorrect": -5.53125,
+          "logprob_diff": 1.939453125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The leaders of the country",
+          "correct": "have",
+          "incorrect": "has",
+          "logprob_correct": -2.619140625,
+          "logprob_incorrect": -6.62109375,
+          "logprob_diff": 4.001953125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The window of the buildings",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -2.130859375,
+          "logprob_incorrect": -4.31640625,
+          "logprob_diff": 2.185546875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The windows of the building",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -1.3134765625,
+          "logprob_incorrect": -4.125,
+          "logprob_diff": 2.8115234375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The price of the items",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -2.087890625,
+          "logprob_incorrect": -4.6484375,
+          "logprob_diff": 2.560546875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The prices of the item",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -1.5546875,
+          "logprob_incorrect": -5.1171875,
+          "logprob_diff": 3.5625,
+          "is_correct": true
+        },
+        {
+          "prefix": "The roof of the houses",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -2.111328125,
+          "logprob_incorrect": -4.109375,
+          "logprob_diff": 1.998046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The roofs of the house",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -1.4716796875,
+          "logprob_incorrect": -5.34765625,
+          "logprob_diff": 3.8759765625,
+          "is_correct": true
+        },
+        {
+          "prefix": "The idea behind the projects",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -1.0947265625,
+          "logprob_incorrect": -4.90625,
+          "logprob_diff": 3.8115234375,
+          "is_correct": true
+        },
+        {
+          "prefix": "The ideas behind the project",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -1.16796875,
+          "logprob_incorrect": -4.73046875,
+          "logprob_diff": 3.5625,
+          "is_correct": true
+        },
+        {
+          "prefix": "The mother of the children",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -2.3125,
+          "logprob_incorrect": -5.4375,
+          "logprob_diff": 3.125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The mothers of the child",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -2.048828125,
+          "logprob_incorrect": -5.671875,
+          "logprob_diff": 3.623046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The opinion of the voters",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -1.56640625,
+          "logprob_incorrect": -5.81640625,
+          "logprob_diff": 4.25,
+          "is_correct": true
+        },
+        {
+          "prefix": "The opinions of the voter",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -1.404296875,
+          "logprob_incorrect": -6.21484375,
+          "logprob_diff": 4.810546875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The report that the committee members reviewed",
+          "correct": "was",
+          "incorrect": "were",
+          "logprob_correct": -3.396484375,
+          "logprob_incorrect": -5.89453125,
+          "logprob_diff": 2.498046875,
+          "is_correct": true
+        },
+        {
+          "prefix": "The reports that the committee member reviewed",
+          "correct": "were",
+          "incorrect": "was",
+          "logprob_correct": -5.73828125,
+          "logprob_incorrect": -5.73828125,
+          "logprob_diff": 0.0,
+          "is_correct": false
+        },
+        {
+          "prefix": "The scientist who studies the animals",
+          "correct": "is",
+          "incorrect": "are",
+          "logprob_correct": -2.177734375,
+          "logprob_incorrect": -5.7421875,
+          "logprob_diff": 3.564453125,
+          "is_correct": true
+        },
+        {
+          "prefix": "The scientists who study the animal",
+          "correct": "are",
+          "incorrect": "is",
+          "logprob_correct": -3.26953125,
+          "logprob_incorrect": -6.14453125,
+          "logprob_diff": 2.875,
+          "is_correct": true
+        }
+      ],
+      "_elapsed_sec": 0.3
+    },
+    "semantic": {
+      "accuracy": 0.5666666666666667,
+      "n_correct": 17,
+      "n_total": 30,
+      "mean_margin": 0.966821797688802,
+      "items": [
+        {
+          "prompt": "man is to woman as king is to",
+          "correct": "queen",
+          "predicted": "queen",
+          "is_correct": true,
+          "margin": 1.1875,
+          "logprobs": {
+            "queen": -5.5703125,
+            "prince": -6.7578125,
+            "duke": -9.3203125,
+            "lord": -7.4453125
+          }
+        },
+        {
+          "prompt": "boy is to girl as brother is to",
+          "correct": "sister",
+          "predicted": "sister",
+          "is_correct": true,
+          "margin": 1.375,
+          "logprobs": {
+            "sister": -2.615234375,
+            "cousin": -4.80078125,
+            "mother": -3.990234375,
+            "aunt": -6.67578125
+          }
+        },
+        {
+          "prompt": "father is to mother as uncle is to",
+          "correct": "aunt",
+          "predicted": "cousin",
+          "is_correct": false,
+          "margin": -0.0625,
+          "logprobs": {
+            "aunt": -4.44921875,
+            "cousin": -4.38671875,
+            "nephew": -5.26171875,
+            "niece": -5.69921875
+          }
+        },
+        {
+          "prompt": "husband is to wife as groom is to",
+          "correct": "bride",
+          "predicted": "bride",
+          "is_correct": true,
+          "margin": 2.0625,
+          "logprobs": {
+            "bride": -3.51171875,
+            "maid": -5.57421875,
+            "guest": -8.2578125,
+            "priest": -8.1328125
+          }
+        },
+        {
+          "prompt": "he is to she as his is to",
+          "correct": "her",
+          "predicted": "her",
+          "is_correct": true,
+          "margin": 0.6240234375,
+          "logprobs": {
+            "her": -1.6787109375,
+            "him": -2.302734375,
+            "its": -6.3046875,
+            "their": -5.3046875
+          }
+        },
+        {
+          "prompt": "hot is to cold as big is to",
+          "correct": "small",
+          "predicted": "small",
+          "is_correct": true,
+          "margin": 1.125,
+          "logprobs": {
+            "small": -6.83984375,
+            "large": -7.96484375,
+            "huge": -9.15625,
+            "tiny": -8.40625
+          }
+        },
+        {
+          "prompt": "up is to down as left is to",
+          "correct": "right",
+          "predicted": "right",
+          "is_correct": true,
+          "margin": 5.1865234375,
+          "logprobs": {
+            "right": -0.6103515625,
+            "wrong": -8.546875,
+            "straight": -7.484375,
+            "center": -5.796875
+          }
+        },
+        {
+          "prompt": "fast is to slow as bright is to",
+          "correct": "dim",
+          "predicted": "light",
+          "is_correct": false,
+          "margin": -2.1875,
+          "logprobs": {
+            "dim": -6.7265625,
+            "dark": -4.7265625,
+            "light": -4.5390625,
+            "dull": -7.2890625
+          }
+        },
+        {
+          "prompt": "happy is to sad as rich is to",
+          "correct": "poor",
+          "predicted": "poor",
+          "is_correct": true,
+          "margin": 4.25,
+          "logprobs": {
+            "poor": -3.06640625,
+            "wealthy": -7.31640625,
+            "broke": -9.5078125,
+            "cheap": -7.31640625
+          }
+        },
+        {
+          "prompt": "open is to close as start is to",
+          "correct": "stop",
+          "predicted": "end",
+          "is_correct": false,
+          "margin": -1.5,
+          "logprobs": {
+            "stop": -4.03125,
+            "begin": -5.28125,
+            "end": -2.53125,
+            "finish": -3.53125
+          }
+        },
+        {
+          "prompt": "finger is to hand as toe is to",
+          "correct": "foot",
+          "predicted": "foot",
+          "is_correct": true,
+          "margin": 2.3125,
+          "logprobs": {
+            "foot": -3.55859375,
+            "leg": -5.87109375,
+            "shoe": -6.74609375,
+            "ankle": -6.18359375
+          }
+        },
+        {
+          "prompt": "page is to book as brick is to",
+          "correct": "wall",
+          "predicted": "house",
+          "is_correct": false,
+          "margin": -0.5,
+          "logprobs": {
+            "wall": -4.94921875,
+            "house": -4.44921875,
+            "floor": -6.76171875,
+            "stone": -5.63671875
+          }
+        },
+        {
+          "prompt": "leaf is to tree as petal is to",
+          "correct": "flower",
+          "predicted": "flower",
+          "is_correct": true,
+          "margin": 2.001953125,
+          "logprobs": {
+            "flower": -2.654296875,
+            "stem": -5.09375,
+            "root": -4.65625,
+            "garden": -5.90625
+          }
+        },
+        {
+          "prompt": "dog is to animal as rose is to",
+          "correct": "flower",
+          "predicted": "tree",
+          "is_correct": false,
+          "margin": -0.6875,
+          "logprobs": {
+            "flower": -5.8828125,
+            "plant": -5.3203125,
+            "tree": -5.1953125,
+            "garden": -6.6328125
+          }
+        },
+        {
+          "prompt": "car is to vehicle as shirt is to",
+          "correct": "clothing",
+          "predicted": "fabric",
+          "is_correct": false,
+          "margin": -0.5625,
+          "logprobs": {
+            "clothing": -6.27734375,
+            "fabric": -5.71484375,
+            "cotton": -8.21875,
+            "fashion": -7.33984375
+          }
+        },
+        {
+          "prompt": "hammer is to tool as violin is to",
+          "correct": "instrument",
+          "predicted": "instrument",
+          "is_correct": true,
+          "margin": 0.625,
+          "logprobs": {
+            "instrument": -3.75,
+            "music": -4.625,
+            "string": -4.375,
+            "orchestra": -6.125
+          }
+        },
+        {
+          "prompt": "eye is to see as ear is to",
+          "correct": "hear",
+          "predicted": "hear",
+          "is_correct": true,
+          "margin": 3.8125,
+          "logprobs": {
+            "hear": -0.5546875,
+            "sound": -6.4921875,
+            "listen": -4.3671875,
+            "speak": -7.3671875
+          }
+        },
+        {
+          "prompt": "pen is to write as knife is to",
+          "correct": "cut",
+          "predicted": "cut",
+          "is_correct": true,
+          "margin": 2.4384765625,
+          "logprobs": {
+            "cut": -1.9052734375,
+            "stab": -4.34375,
+            "slice": -5.40625,
+            "cook": -4.84375
+          }
+        },
+        {
+          "prompt": "bird is to fly as fish is to",
+          "correct": "swim",
+          "predicted": "swim",
+          "is_correct": true,
+          "margin": 3.0625,
+          "logprobs": {
+            "swim": -3.26171875,
+            "water": -7.01171875,
+            "ocean": -10.5078125,
+            "dive": -6.32421875
+          }
+        },
+        {
+          "prompt": "warm is to hot as cool is to",
+          "correct": "cold",
+          "predicted": "warm",
+          "is_correct": false,
+          "margin": -0.875,
+          "logprobs": {
+            "cold": -2.720703125,
+            "warm": -1.845703125,
+            "ice": -6.97265625,
+            "freeze": -7.28515625
+          }
+        },
+        {
+          "prompt": "like is to love as dislike is to",
+          "correct": "hate",
+          "predicted": "hate",
+          "is_correct": true,
+          "margin": 4.060546875,
+          "logprobs": {
+            "hate": -2.470703125,
+            "anger": -6.53125,
+            "fury": -9.46875,
+            "spite": -8.84375
+          }
+        },
+        {
+          "prompt": "floor is to ceiling as bottom is to",
+          "correct": "top",
+          "predicted": "top",
+          "is_correct": true,
+          "margin": 2.564453125,
+          "logprobs": {
+            "top": -3.466796875,
+            "up": -7.59375,
+            "above": -6.03125,
+            "high": -6.53125
+          }
+        },
+        {
+          "prompt": "wood is to table as metal is to",
+          "correct": "car",
+          "predicted": "steel",
+          "is_correct": false,
+          "margin": -0.6875,
+          "logprobs": {
+            "car": -5.671875,
+            "iron": -6.359375,
+            "steel": -4.984375,
+            "gold": -6.921875
+          }
+        },
+        {
+          "prompt": "France is to Paris as Germany is to",
+          "correct": "Berlin",
+          "predicted": "Berlin",
+          "is_correct": true,
+          "margin": 1.875,
+          "logprobs": {
+            "Berlin": -3.13671875,
+            "Munich": -5.01171875,
+            "Hamburg": -5.88671875,
+            "Frankfurt": -5.01171875
+          }
+        },
+        {
+          "prompt": "Japan is to Tokyo as China is to",
+          "correct": "Beijing",
+          "predicted": "Hong Kong",
+          "is_correct": false,
+          "margin": -1.2830657958984375,
+          "logprobs": {
+            "Beijing": -3.4765625,
+            "Shanghai": -4.5390625,
+            "Hong Kong": -2.1934967041015625,
+            "Taipei": -2.98895263671875
+          }
+        },
+        {
+          "prompt": "Italy is to Rome as Spain is to",
+          "correct": "Madrid",
+          "predicted": "Seville",
+          "is_correct": false,
+          "margin": -1.2132568359375,
+          "logprobs": {
+            "Madrid": -5.40625,
+            "Barcelona": -6.34375,
+            "Seville": -4.1929931640625,
+            "Lisbon": -6.84375
+          }
+        },
+        {
+          "prompt": "USA is to Washington as UK is to",
+          "correct": "London",
+          "predicted": "London",
+          "is_correct": true,
+          "margin": 1.8125,
+          "logprobs": {
+            "London": -4.3203125,
+            "Manchester": -6.9453125,
+            "Edinburgh": -7.6953125,
+            "Dublin": -6.1328125
+          }
+        },
+        {
+          "prompt": "run is to ran as eat is to",
+          "correct": "ate",
+          "predicted": "eating",
+          "is_correct": false,
+          "margin": -1.0625,
+          "logprobs": {
+            "ate": -8.6328125,
+            "eaten": -9.1328125,
+            "eating": -7.5703125,
+            "eats": -8.2578125
+          }
+        },
+        {
+          "prompt": "go is to went as come is to",
+          "correct": "came",
+          "predicted": "gone",
+          "is_correct": false,
+          "margin": -0.1875,
+          "logprobs": {
+            "came": -6.97265625,
+            "coming": -8.84375,
+            "comes": -7.03515625,
+            "gone": -6.78515625
+          }
+        },
+        {
+          "prompt": "sing is to sang as drink is to",
+          "correct": "drank",
+          "predicted": "drunk",
+          "is_correct": false,
+          "margin": -0.5625,
+          "logprobs": {
+            "drank": -6.296875,
+            "drunk": -5.734375,
+            "drinking": -5.921875,
+            "drinks": -7.234375
+          }
+        }
+      ],
+      "_elapsed_sec": 0.4
+    },
+    "arithmetic": {
+      "accuracy": 0.01,
+      "n_correct": 2,
+      "n_total": 200,
+      "n_shots": 3,
+      "by_operation": {
+        "addition": {
+          "operation": "addition",
+          "accuracy": 0.0,
+          "n_correct": 0,
+          "n_total": 100,
+          "mean_logprob": -5.6719140625,
+          "items": [
+            {
+              "question": "81 + 14 =",
+              "answer": "95",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.81640625,
+              "logprob": -5.81640625
+            },
+            {
+              "question": "3 + 94 =",
+              "answer": "97",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.67578125,
+              "logprob": -5.67578125
+            },
+            {
+              "question": "35 + 31 =",
+              "answer": "66",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.234375,
+              "logprob": -4.234375
+            },
+            {
+              "question": "28 + 17 =",
+              "answer": "45",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.60546875,
+              "logprob": -4.60546875
+            },
+            {
+              "question": "94 + 13 =",
+              "answer": "107",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.08203125,
+              "logprob": -6.08203125
+            },
+            {
+              "question": "86 + 94 =",
+              "answer": "180",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.078125,
+              "logprob": -6.078125
+            },
+            {
+              "question": "69 + 11 =",
+              "answer": "80",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -4.1640625,
+              "logprob": -4.1640625
+            },
+            {
+              "question": "75 + 54 =",
+              "answer": "129",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.12890625,
+              "logprob": -7.12890625
+            },
+            {
+              "question": "4 + 3 =",
+              "answer": "7",
+              "predicted_first_token": "20",
+              "is_correct": false,
+              "mean_logprob": -4.25390625,
+              "logprob": -4.25390625
+            },
+            {
+              "question": "11 + 27 =",
+              "answer": "38",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.625,
+              "logprob": -4.625
+            },
+            {
+              "question": "29 + 64 =",
+              "answer": "93",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.90234375,
+              "logprob": -5.90234375
+            },
+            {
+              "question": "77 + 3 =",
+              "answer": "80",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -4.30859375,
+              "logprob": -4.30859375
+            },
+            {
+              "question": "71 + 25 =",
+              "answer": "96",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.13671875,
+              "logprob": -5.13671875
+            },
+            {
+              "question": "91 + 83 =",
+              "answer": "174",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.23828125,
+              "logprob": -7.23828125
+            },
+            {
+              "question": "89 + 69 =",
+              "answer": "158",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.72265625,
+              "logprob": -6.72265625
+            },
+            {
+              "question": "53 + 28 =",
+              "answer": "81",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -5.265625,
+              "logprob": -5.265625
+            },
+            {
+              "question": "57 + 75 =",
+              "answer": "132",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.3203125,
+              "logprob": -6.3203125
+            },
+            {
+              "question": "35 + 0 =",
+              "answer": "35",
+              "predicted_first_token": "50",
+              "is_correct": false,
+              "mean_logprob": -4.5390625,
+              "logprob": -4.5390625
+            },
+            {
+              "question": "97 + 20 =",
+              "answer": "117",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.53515625,
+              "logprob": -6.53515625
+            },
+            {
+              "question": "89 + 54 =",
+              "answer": "143",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.18359375,
+              "logprob": -7.18359375
+            },
+            {
+              "question": "43 + 35 =",
+              "answer": "78",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.60546875,
+              "logprob": -4.60546875
+            },
+            {
+              "question": "19 + 27 =",
+              "answer": "46",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -5.05078125,
+              "logprob": -5.05078125
+            },
+            {
+              "question": "97 + 43 =",
+              "answer": "140",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.06640625,
+              "logprob": -6.06640625
+            },
+            {
+              "question": "13 + 11 =",
+              "answer": "24",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.88671875,
+              "logprob": -4.88671875
+            },
+            {
+              "question": "48 + 12 =",
+              "answer": "60",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -2.646484375,
+              "logprob": -2.646484375
+            },
+            {
+              "question": "45 + 44 =",
+              "answer": "89",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -6.15234375,
+              "logprob": -6.15234375
+            },
+            {
+              "question": "77 + 33 =",
+              "answer": "110",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -4.96484375,
+              "logprob": -4.96484375
+            },
+            {
+              "question": "5 + 93 =",
+              "answer": "98",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.28125,
+              "logprob": -5.28125
+            },
+            {
+              "question": "58 + 68 =",
+              "answer": "126",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.3046875,
+              "logprob": -6.3046875
+            },
+            {
+              "question": "15 + 48 =",
+              "answer": "63",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.5703125,
+              "logprob": -4.5703125
+            },
+            {
+              "question": "10 + 70 =",
+              "answer": "80",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -3.896484375,
+              "logprob": -3.896484375
+            },
+            {
+              "question": "37 + 80 =",
+              "answer": "117",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.33203125,
+              "logprob": -6.33203125
+            },
+            {
+              "question": "79 + 46 =",
+              "answer": "125",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.83984375,
+              "logprob": -5.83984375
+            },
+            {
+              "question": "73 + 24 =",
+              "answer": "97",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.546875,
+              "logprob": -5.546875
+            },
+            {
+              "question": "90 + 8 =",
+              "answer": "98",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.29296875,
+              "logprob": -5.29296875
+            },
+            {
+              "question": "5 + 84 =",
+              "answer": "89",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.80859375,
+              "logprob": -5.80859375
+            },
+            {
+              "question": "29 + 98 =",
+              "answer": "127",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.29296875,
+              "logprob": -6.29296875
+            },
+            {
+              "question": "37 + 10 =",
+              "answer": "47",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -5.09375,
+              "logprob": -5.09375
+            },
+            {
+              "question": "29 + 12 =",
+              "answer": "41",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -5.2109375,
+              "logprob": -5.2109375
+            },
+            {
+              "question": "48 + 35 =",
+              "answer": "83",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.546875,
+              "logprob": -5.546875
+            },
+            {
+              "question": "58 + 81 =",
+              "answer": "139",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.30078125,
+              "logprob": -7.30078125
+            },
+            {
+              "question": "46 + 20 =",
+              "answer": "66",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.08203125,
+              "logprob": -4.08203125
+            },
+            {
+              "question": "47 + 45 =",
+              "answer": "92",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.53125,
+              "logprob": -5.53125
+            },
+            {
+              "question": "26 + 85 =",
+              "answer": "111",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.64453125,
+              "logprob": -5.64453125
+            },
+            {
+              "question": "34 + 89 =",
+              "answer": "123",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.30078125,
+              "logprob": -6.30078125
+            },
+            {
+              "question": "87 + 82 =",
+              "answer": "169",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.453125,
+              "logprob": -7.453125
+            },
+            {
+              "question": "9 + 77 =",
+              "answer": "86",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.87109375,
+              "logprob": -5.87109375
+            },
+            {
+              "question": "81 + 21 =",
+              "answer": "102",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.2890625,
+              "logprob": -5.2890625
+            },
+            {
+              "question": "68 + 93 =",
+              "answer": "161",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.30859375,
+              "logprob": -7.30859375
+            },
+            {
+              "question": "31 + 20 =",
+              "answer": "51",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.66796875,
+              "logprob": -4.66796875
+            },
+            {
+              "question": "59 + 48 =",
+              "answer": "107",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.99609375,
+              "logprob": -5.99609375
+            },
+            {
+              "question": "34 + 81 =",
+              "answer": "115",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.390625,
+              "logprob": -5.390625
+            },
+            {
+              "question": "88 + 71 =",
+              "answer": "159",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.17578125,
+              "logprob": -7.17578125
+            },
+            {
+              "question": "28 + 87 =",
+              "answer": "115",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.46484375,
+              "logprob": -5.46484375
+            },
+            {
+              "question": "41 + 98 =",
+              "answer": "139",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.13671875,
+              "logprob": -7.13671875
+            },
+            {
+              "question": "99 + 7 =",
+              "answer": "106",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.38671875,
+              "logprob": -5.38671875
+            },
+            {
+              "question": "29 + 4 =",
+              "answer": "33",
+              "predicted_first_token": "50",
+              "is_correct": false,
+              "mean_logprob": -4.859375,
+              "logprob": -4.859375
+            },
+            {
+              "question": "40 + 51 =",
+              "answer": "91",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.95703125,
+              "logprob": -5.95703125
+            },
+            {
+              "question": "34 + 8 =",
+              "answer": "42",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -5.4140625,
+              "logprob": -5.4140625
+            },
+            {
+              "question": "27 + 72 =",
+              "answer": "99",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.90234375,
+              "logprob": -5.90234375
+            },
+            {
+              "question": "91 + 40 =",
+              "answer": "131",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.10546875,
+              "logprob": -7.10546875
+            },
+            {
+              "question": "27 + 83 =",
+              "answer": "110",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.08203125,
+              "logprob": -5.08203125
+            },
+            {
+              "question": "63 + 50 =",
+              "answer": "113",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.6484375,
+              "logprob": -5.6484375
+            },
+            {
+              "question": "82 + 58 =",
+              "answer": "140",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.984375,
+              "logprob": -5.984375
+            },
+            {
+              "question": "18 + 33 =",
+              "answer": "51",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.69921875,
+              "logprob": -4.69921875
+            },
+            {
+              "question": "17 + 31 =",
+              "answer": "48",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.4140625,
+              "logprob": -4.4140625
+            },
+            {
+              "question": "95 + 71 =",
+              "answer": "166",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.53125,
+              "logprob": -7.53125
+            },
+            {
+              "question": "68 + 33 =",
+              "answer": "101",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -4.92578125,
+              "logprob": -4.92578125
+            },
+            {
+              "question": "95 + 74 =",
+              "answer": "169",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.58203125,
+              "logprob": -7.58203125
+            },
+            {
+              "question": "54 + 74 =",
+              "answer": "128",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.76171875,
+              "logprob": -5.76171875
+            },
+            {
+              "question": "51 + 46 =",
+              "answer": "97",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.5625,
+              "logprob": -5.5625
+            },
+            {
+              "question": "28 + 17 =",
+              "answer": "45",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.60546875,
+              "logprob": -4.60546875
+            },
+            {
+              "question": "65 + 63 =",
+              "answer": "128",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.91015625,
+              "logprob": -5.91015625
+            },
+            {
+              "question": "11 + 96 =",
+              "answer": "107",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.953125,
+              "logprob": -5.953125
+            },
+            {
+              "question": "6 + 14 =",
+              "answer": "20",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.25390625,
+              "logprob": -4.25390625
+            },
+            {
+              "question": "19 + 80 =",
+              "answer": "99",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -5.8125,
+              "logprob": -5.8125
+            },
+            {
+              "question": "20 + 87 =",
+              "answer": "107",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -6.12109375,
+              "logprob": -6.12109375
+            },
+            {
+              "question": "54 + 76 =",
+              "answer": "130",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.8046875,
+              "logprob": -5.8046875
+            },
+            {
+              "question": "8 + 49 =",
+              "answer": "57",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -4.71484375,
+              "logprob": -4.71484375
+            },
+            {
+              "question": "48 + 76 =",
+              "answer": "124",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.46484375,
+              "logprob": -6.46484375
+            },
+            {
+              "question": "59 + 67 =",
+              "answer": "126",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.24609375,
+              "logprob": -6.24609375
+            },
+            {
+              "question": "32 + 70 =",
+              "answer": "102",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.3671875,
+              "logprob": -5.3671875
+            },
+            {
+              "question": "1 + 87 =",
+              "answer": "88",
+              "predicted_first_token": "0",
+              "is_correct": false,
+              "mean_logprob": -5.7109375,
+              "logprob": -5.7109375
+            },
+            {
+              "question": "92 + 14 =",
+              "answer": "106",
+              "predicted_first_token": "50",
+              "is_correct": false,
+              "mean_logprob": -5.48828125,
+              "logprob": -5.48828125
+            },
+            {
+              "question": "87 + 68 =",
+              "answer": "155",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.86328125,
+              "logprob": -6.86328125
+            },
+            {
+              "question": "96 + 34 =",
+              "answer": "130",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.734375,
+              "logprob": -5.734375
+            },
+            {
+              "question": "98 + 82 =",
+              "answer": "180",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.29296875,
+              "logprob": -6.29296875
+            },
+            {
+              "question": "43 + 14 =",
+              "answer": "57",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.02734375,
+              "logprob": -4.02734375
+            },
+            {
+              "question": "37 + 55 =",
+              "answer": "92",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.41796875,
+              "logprob": -5.41796875
+            },
+            {
+              "question": "20 + 58 =",
+              "answer": "78",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -4.66015625,
+              "logprob": -4.66015625
+            },
+            {
+              "question": "0 + 92 =",
+              "answer": "92",
+              "predicted_first_token": "0",
+              "is_correct": false,
+              "mean_logprob": -5.609375,
+              "logprob": -5.609375
+            },
+            {
+              "question": "92 + 33 =",
+              "answer": "125",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.1484375,
+              "logprob": -6.1484375
+            },
+            {
+              "question": "64 + 97 =",
+              "answer": "161",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.1328125,
+              "logprob": -7.1328125
+            },
+            {
+              "question": "22 + 64 =",
+              "answer": "86",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.92578125,
+              "logprob": -5.92578125
+            },
+            {
+              "question": "13 + 80 =",
+              "answer": "93",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.8671875,
+              "logprob": -5.8671875
+            },
+            {
+              "question": "38 + 81 =",
+              "answer": "119",
+              "predicted_first_token": "50",
+              "is_correct": false,
+              "mean_logprob": -6.84765625,
+              "logprob": -6.84765625
+            },
+            {
+              "question": "64 + 77 =",
+              "answer": "141",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -7.26953125,
+              "logprob": -7.26953125
+            },
+            {
+              "question": "25 + 19 =",
+              "answer": "44",
+              "predicted_first_token": "60",
+              "is_correct": false,
+              "mean_logprob": -5.16796875,
+              "logprob": -5.16796875
+            },
+            {
+              "question": "47 + 97 =",
+              "answer": "144",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -6.26953125,
+              "logprob": -6.26953125
+            },
+            {
+              "question": "20 + 69 =",
+              "answer": "89",
+              "predicted_first_token": "100",
+              "is_correct": false,
+              "mean_logprob": -5.8671875,
+              "logprob": -5.8671875
+            }
+          ]
+        },
+        "multiplication": {
+          "operation": "multiplication",
+          "accuracy": 0.02,
+          "n_correct": 2,
+          "n_total": 100,
+          "mean_logprob": -4.52498046875,
+          "items": [
+            {
+              "question": "0 * 4 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.751953125,
+              "logprob": -2.751953125
+            },
+            {
+              "question": "11 * 12 =",
+              "answer": "132",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -7.27734375,
+              "logprob": -7.27734375
+            },
+            {
+              "question": "2 * 7 =",
+              "answer": "14",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.4375,
+              "logprob": -5.4375
+            },
+            {
+              "question": "5 * 10 =",
+              "answer": "50",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.736328125,
+              "logprob": -3.736328125
+            },
+            {
+              "question": "11 * 12 =",
+              "answer": "132",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -7.27734375,
+              "logprob": -7.27734375
+            },
+            {
+              "question": "1 * 7 =",
+              "answer": "7",
+              "predicted_first_token": "33",
+              "is_correct": false,
+              "mean_logprob": -6.61328125,
+              "logprob": -6.61328125
+            },
+            {
+              "question": "9 * 7 =",
+              "answer": "63",
+              "predicted_first_token": "33",
+              "is_correct": false,
+              "mean_logprob": -5.98828125,
+              "logprob": -5.98828125
+            },
+            {
+              "question": "9 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.484375,
+              "logprob": -2.484375
+            },
+            {
+              "question": "8 * 6 =",
+              "answer": "48",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.06640625,
+              "logprob": -4.06640625
+            },
+            {
+              "question": "9 * 5 =",
+              "answer": "45",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.5234375,
+              "logprob": -4.5234375
+            },
+            {
+              "question": "9 * 8 =",
+              "answer": "72",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.49609375,
+              "logprob": -5.49609375
+            },
+            {
+              "question": "12 * 6 =",
+              "answer": "72",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.37890625,
+              "logprob": -5.37890625
+            },
+            {
+              "question": "6 * 2 =",
+              "answer": "12",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.19921875,
+              "logprob": -4.19921875
+            },
+            {
+              "question": "0 * 1 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.60546875,
+              "logprob": -2.60546875
+            },
+            {
+              "question": "1 * 6 =",
+              "answer": "6",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.64453125,
+              "logprob": -5.64453125
+            },
+            {
+              "question": "2 * 1 =",
+              "answer": "2",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.78125,
+              "logprob": -4.78125
+            },
+            {
+              "question": "2 * 8 =",
+              "answer": "16",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.37109375,
+              "logprob": -4.37109375
+            },
+            {
+              "question": "7 * 2 =",
+              "answer": "14",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.17578125,
+              "logprob": -5.17578125
+            },
+            {
+              "question": "12 * 6 =",
+              "answer": "72",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.37890625,
+              "logprob": -5.37890625
+            },
+            {
+              "question": "9 * 8 =",
+              "answer": "72",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.49609375,
+              "logprob": -5.49609375
+            },
+            {
+              "question": "4 * 9 =",
+              "answer": "36",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.5859375,
+              "logprob": -2.5859375
+            },
+            {
+              "question": "2 * 6 =",
+              "answer": "12",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.38671875,
+              "logprob": -4.38671875
+            },
+            {
+              "question": "1 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "0",
+              "is_correct": true,
+              "mean_logprob": -2.048828125,
+              "logprob": -2.048828125
+            },
+            {
+              "question": "9 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.484375,
+              "logprob": -2.484375
+            },
+            {
+              "question": "2 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.248046875,
+              "logprob": -2.248046875
+            },
+            {
+              "question": "2 * 4 =",
+              "answer": "8",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.58203125,
+              "logprob": -4.58203125
+            },
+            {
+              "question": "4 * 1 =",
+              "answer": "4",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.546875,
+              "logprob": -4.546875
+            },
+            {
+              "question": "8 * 9 =",
+              "answer": "72",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.34765625,
+              "logprob": -5.34765625
+            },
+            {
+              "question": "1 * 9 =",
+              "answer": "9",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.88671875,
+              "logprob": -5.88671875
+            },
+            {
+              "question": "10 * 10 =",
+              "answer": "100",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.45703125,
+              "logprob": -4.45703125
+            },
+            {
+              "question": "10 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.541015625,
+              "logprob": -2.541015625
+            },
+            {
+              "question": "1 * 9 =",
+              "answer": "9",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.88671875,
+              "logprob": -5.88671875
+            },
+            {
+              "question": "7 * 12 =",
+              "answer": "84",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.87890625,
+              "logprob": -5.87890625
+            },
+            {
+              "question": "10 * 11 =",
+              "answer": "110",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -6.53125,
+              "logprob": -6.53125
+            },
+            {
+              "question": "5 * 5 =",
+              "answer": "25",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -6.22265625,
+              "logprob": -6.22265625
+            },
+            {
+              "question": "8 * 10 =",
+              "answer": "80",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.48046875,
+              "logprob": -5.48046875
+            },
+            {
+              "question": "11 * 7 =",
+              "answer": "77",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -8.2421875,
+              "logprob": -8.2421875
+            },
+            {
+              "question": "2 * 2 =",
+              "answer": "4",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.38671875,
+              "logprob": -4.38671875
+            },
+            {
+              "question": "1 * 12 =",
+              "answer": "12",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.6328125,
+              "logprob": -3.6328125
+            },
+            {
+              "question": "5 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.2890625,
+              "logprob": -2.2890625
+            },
+            {
+              "question": "9 * 4 =",
+              "answer": "36",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.654296875,
+              "logprob": -2.654296875
+            },
+            {
+              "question": "5 * 11 =",
+              "answer": "55",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.6640625,
+              "logprob": -5.6640625
+            },
+            {
+              "question": "2 * 10 =",
+              "answer": "20",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.1875,
+              "logprob": -4.1875
+            },
+            {
+              "question": "9 * 1 =",
+              "answer": "9",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.765625,
+              "logprob": -5.765625
+            },
+            {
+              "question": "8 * 10 =",
+              "answer": "80",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.48046875,
+              "logprob": -5.48046875
+            },
+            {
+              "question": "1 * 4 =",
+              "answer": "4",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.5,
+              "logprob": -4.5
+            },
+            {
+              "question": "7 * 12 =",
+              "answer": "84",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.87890625,
+              "logprob": -5.87890625
+            },
+            {
+              "question": "11 * 5 =",
+              "answer": "55",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -6.09765625,
+              "logprob": -6.09765625
+            },
+            {
+              "question": "11 * 6 =",
+              "answer": "66",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.609375,
+              "logprob": -5.609375
+            },
+            {
+              "question": "0 * 7 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.35546875,
+              "logprob": -3.35546875
+            },
+            {
+              "question": "6 * 9 =",
+              "answer": "54",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.96484375,
+              "logprob": -4.96484375
+            },
+            {
+              "question": "12 * 1 =",
+              "answer": "12",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.1171875,
+              "logprob": -4.1171875
+            },
+            {
+              "question": "5 * 2 =",
+              "answer": "10",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.31640625,
+              "logprob": -5.31640625
+            },
+            {
+              "question": "10 * 1 =",
+              "answer": "10",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.39453125,
+              "logprob": -5.39453125
+            },
+            {
+              "question": "10 * 11 =",
+              "answer": "110",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -6.53125,
+              "logprob": -6.53125
+            },
+            {
+              "question": "2 * 9 =",
+              "answer": "18",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.05078125,
+              "logprob": -5.05078125
+            },
+            {
+              "question": "12 * 4 =",
+              "answer": "48",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.1015625,
+              "logprob": -3.1015625
+            },
+            {
+              "question": "1 * 11 =",
+              "answer": "11",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.17578125,
+              "logprob": -5.17578125
+            },
+            {
+              "question": "8 * 6 =",
+              "answer": "48",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.06640625,
+              "logprob": -4.06640625
+            },
+            {
+              "question": "7 * 9 =",
+              "answer": "63",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -6.20703125,
+              "logprob": -6.20703125
+            },
+            {
+              "question": "0 * 2 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.89453125,
+              "logprob": -2.89453125
+            },
+            {
+              "question": "0 * 1 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.60546875,
+              "logprob": -2.60546875
+            },
+            {
+              "question": "12 * 1 =",
+              "answer": "12",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.1171875,
+              "logprob": -4.1171875
+            },
+            {
+              "question": "2 * 11 =",
+              "answer": "22",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.35546875,
+              "logprob": -4.35546875
+            },
+            {
+              "question": "0 * 12 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.91796875,
+              "logprob": -2.91796875
+            },
+            {
+              "question": "12 * 5 =",
+              "answer": "60",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.36328125,
+              "logprob": -4.36328125
+            },
+            {
+              "question": "1 * 11 =",
+              "answer": "11",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.17578125,
+              "logprob": -5.17578125
+            },
+            {
+              "question": "8 * 7 =",
+              "answer": "56",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.96484375,
+              "logprob": -4.96484375
+            },
+            {
+              "question": "4 * 12 =",
+              "answer": "48",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.26953125,
+              "logprob": -3.26953125
+            },
+            {
+              "question": "11 * 7 =",
+              "answer": "77",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -8.2421875,
+              "logprob": -8.2421875
+            },
+            {
+              "question": "5 * 6 =",
+              "answer": "30",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.53515625,
+              "logprob": -2.53515625
+            },
+            {
+              "question": "1 * 11 =",
+              "answer": "11",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.17578125,
+              "logprob": -5.17578125
+            },
+            {
+              "question": "0 * 1 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.60546875,
+              "logprob": -2.60546875
+            },
+            {
+              "question": "11 * 3 =",
+              "answer": "33",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.392578125,
+              "logprob": -2.392578125
+            },
+            {
+              "question": "10 * 6 =",
+              "answer": "60",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.37890625,
+              "logprob": -4.37890625
+            },
+            {
+              "question": "3 * 10 =",
+              "answer": "30",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.845703125,
+              "logprob": -2.845703125
+            },
+            {
+              "question": "9 * 6 =",
+              "answer": "54",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.1015625,
+              "logprob": -5.1015625
+            },
+            {
+              "question": "4 * 9 =",
+              "answer": "36",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.5859375,
+              "logprob": -2.5859375
+            },
+            {
+              "question": "9 * 6 =",
+              "answer": "54",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.1015625,
+              "logprob": -5.1015625
+            },
+            {
+              "question": "12 * 5 =",
+              "answer": "60",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.36328125,
+              "logprob": -4.36328125
+            },
+            {
+              "question": "6 * 5 =",
+              "answer": "30",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.888671875,
+              "logprob": -2.888671875
+            },
+            {
+              "question": "0 * 2 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.89453125,
+              "logprob": -2.89453125
+            },
+            {
+              "question": "8 * 2 =",
+              "answer": "16",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.4453125,
+              "logprob": -4.4453125
+            },
+            {
+              "question": "12 * 3 =",
+              "answer": "36",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.666015625,
+              "logprob": -2.666015625
+            },
+            {
+              "question": "11 * 11 =",
+              "answer": "121",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -8.4375,
+              "logprob": -8.4375
+            },
+            {
+              "question": "0 * 10 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.140625,
+              "logprob": -3.140625
+            },
+            {
+              "question": "3 * 4 =",
+              "answer": "12",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.28515625,
+              "logprob": -4.28515625
+            },
+            {
+              "question": "3 * 5 =",
+              "answer": "15",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -6.1015625,
+              "logprob": -6.1015625
+            },
+            {
+              "question": "3 * 12 =",
+              "answer": "36",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.05859375,
+              "logprob": -3.05859375
+            },
+            {
+              "question": "3 * 6 =",
+              "answer": "18",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.5546875,
+              "logprob": -5.5546875
+            },
+            {
+              "question": "6 * 3 =",
+              "answer": "18",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.46484375,
+              "logprob": -5.46484375
+            },
+            {
+              "question": "0 * 7 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.35546875,
+              "logprob": -3.35546875
+            },
+            {
+              "question": "8 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -2.37890625,
+              "logprob": -2.37890625
+            },
+            {
+              "question": "1 * 0 =",
+              "answer": "0",
+              "predicted_first_token": "0",
+              "is_correct": true,
+              "mean_logprob": -2.048828125,
+              "logprob": -2.048828125
+            },
+            {
+              "question": "0 * 8 =",
+              "answer": "0",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.0625,
+              "logprob": -3.0625
+            },
+            {
+              "question": "9 * 8 =",
+              "answer": "72",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.49609375,
+              "logprob": -5.49609375
+            },
+            {
+              "question": "8 * 8 =",
+              "answer": "64",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -3.18359375,
+              "logprob": -3.18359375
+            },
+            {
+              "question": "1 * 9 =",
+              "answer": "9",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.88671875,
+              "logprob": -5.88671875
+            },
+            {
+              "question": "5 * 4 =",
+              "answer": "20",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -5.69921875,
+              "logprob": -5.69921875
+            },
+            {
+              "question": "3 * 2 =",
+              "answer": "6",
+              "predicted_first_token": "32",
+              "is_correct": false,
+              "mean_logprob": -4.98828125,
+              "logprob": -4.98828125
+            }
+          ]
+        }
+      },
+      "_elapsed_sec": 1.3
+    },
+    "icl": {
+      "accuracy": 0.5,
+      "n_shots": 4,
+      "mean_icl_gain": -0.08333333333333333,
+      "per_task_icl_gains": {
+        "sentiment": 0.0,
+        "category": 0.0,
+        "parity": -0.25
+      },
+      "tasks": {
+        "sentiment_0shot": {
+          "accuracy": 0.5,
+          "n_correct": 8,
+          "n_total": 16,
+          "items": [
+            {
+              "text": "A total waste of time and money",
+              "label": "bar",
+              "predicted": "foo",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.7310585786300049,
+                "bar": 0.2689414213699951
+              }
+            },
+            {
+              "text": "Truly awful in every way",
+              "label": "bar",
+              "predicted": "foo",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.7662936430859597,
+                "bar": 0.23370635691404026
+              }
+            },
+            {
+              "text": "I was deeply disappointed by this",
+              "label": "bar",
+              "predicted": "foo",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.8354835371034369,
+                "bar": 0.1645164628965632
+              }
+            },
+            {
+              "text": "An awful and pointless story",
+              "label": "bar",
+              "predicted": "foo",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.8596637505099167,
+                "bar": 0.14033624949008322
+              }
+            },
+            {
+              "text": "An incredible and touching story",
+              "label": "foo",
+              "predicted": "foo",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.665410558746814,
+                "bar": 0.33458944125318596
+              }
+            },
+            {
+              "text": "The performances were embarrassing",
+              "label": "bar",
+              "predicted": "foo",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.6926419831347361,
+                "bar": 0.30735801686526387
+              }
+            },
+            {
+              "text": "I was deeply impressed by this",
+              "label": "foo",
+              "predicted": "foo",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.7549149868676283,
+                "bar": 0.24508501313237172
+              }
+            },
+            {
+              "text": "The acting was wooden and lifeless",
+              "label": "bar",
+              "predicted": "foo",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.5621765008857981,
+                "bar": 0.4378234991142019
+              }
+            },
+            {
+              "text": "Worst film I have seen this year",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.48438008427698437,
+                "bar": 0.5156199157230156
+              }
+            },
+            {
+              "text": "The acting was superb and moving",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.46879062662624377,
+                "bar": 0.5312093733737563
+              }
+            },
+            {
+              "text": "A dreadful and tedious movie",
+              "label": "bar",
+              "predicted": "foo",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.7431680086124811,
+                "bar": 0.25683199138751883
+              }
+            },
+            {
+              "text": "A brilliant masterpiece of cinema",
+              "label": "foo",
+              "predicted": "foo",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.5467381519846138,
+                "bar": 0.45326184801538616
+              }
+            },
+            {
+              "text": "The performances were outstanding",
+              "label": "foo",
+              "predicted": "foo",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.5312093733737563,
+                "bar": 0.46879062662624377
+              }
+            },
+            {
+              "text": "Best film I have seen this year",
+              "label": "foo",
+              "predicted": "foo",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.5467381519846138,
+                "bar": 0.45326184801538616
+              }
+            },
+            {
+              "text": "Truly excellent in every way",
+              "label": "foo",
+              "predicted": "foo",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.6076631698328917,
+                "bar": 0.3923368301671084
+              }
+            },
+            {
+              "text": "A delightful and heartwarming movie",
+              "label": "foo",
+              "predicted": "foo",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.6513548646660542,
+                "bar": 0.34864513533394575
+              }
+            }
+          ]
+        },
+        "sentiment_4shot": {
+          "accuracy": 0.5,
+          "n_correct": 8,
+          "n_total": 16,
+          "items": [
+            {
+              "text": "A total waste of time and money",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.05037733030719283,
+                "bar": 0.9496226696928073
+              }
+            },
+            {
+              "text": "Truly awful in every way",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.02934002968322613,
+                "bar": 0.970659970316774
+              }
+            },
+            {
+              "text": "I was deeply disappointed by this",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.022999303378148414,
+                "bar": 0.9770006966218517
+              }
+            },
+            {
+              "text": "An awful and pointless story",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.08035746882220708,
+                "bar": 0.9196425311777929
+              }
+            },
+            {
+              "text": "An incredible and touching story",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.03305475112948899,
+                "bar": 0.9669452488705109
+              }
+            },
+            {
+              "text": "The performances were embarrassing",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.029298340865850783,
+                "bar": 0.9707016591341491
+              }
+            },
+            {
+              "text": "I was deeply impressed by this",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.02757218742809722,
+                "bar": 0.9724278125719029
+              }
+            },
+            {
+              "text": "The acting was wooden and lifeless",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.014036571009021169,
+                "bar": 0.9859634289909789
+              }
+            },
+            {
+              "text": "Worst film I have seen this year",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.014964282326597507,
+                "bar": 0.9850357176734026
+              }
+            },
+            {
+              "text": "The acting was superb and moving",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.01694742205226214,
+                "bar": 0.9830525779477379
+              }
+            },
+            {
+              "text": "A dreadful and tedious movie",
+              "label": "bar",
+              "predicted": "bar",
+              "is_correct": true,
+              "probs": {
+                "foo": 0.05662633577661511,
+                "bar": 0.9433736642233849
+              }
+            },
+            {
+              "text": "A brilliant masterpiece of cinema",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.022944508000119528,
+                "bar": 0.9770554919998805
+              }
+            },
+            {
+              "text": "The performances were outstanding",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.029312230751356316,
+                "bar": 0.9706877692486436
+              }
+            },
+            {
+              "text": "Best film I have seen this year",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.013203722124654475,
+                "bar": 0.9867962778753456
+              }
+            },
+            {
+              "text": "Truly excellent in every way",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.02596970555031067,
+                "bar": 0.9740302944496892
+              }
+            },
+            {
+              "text": "A delightful and heartwarming movie",
+              "label": "foo",
+              "predicted": "bar",
+              "is_correct": false,
+              "probs": {
+                "foo": 0.021605008948693636,
+                "bar": 0.9783949910513063
+              }
+            }
+          ]
+        },
+        "category_0shot": {
+          "accuracy": 0.5,
+          "n_correct": 8,
+          "n_total": 16,
+          "items": [
+            {
+              "text": "yellow",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.8175744761936437,
+                "beta": 0.18242552380635632
+              }
+            },
+            {
+              "text": "rabbit",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.6076631698328917,
+                "beta": 0.3923368301671084
+              }
+            },
+            {
+              "text": "brown",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.7772998611746911,
+                "beta": 0.22270013882530884
+              }
+            },
+            {
+              "text": "pink",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.8519528019683106,
+                "beta": 0.1480471980316895
+              }
+            },
+            {
+              "text": "whale",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.6370307944803831,
+                "beta": 0.3629692055196168
+              }
+            },
+            {
+              "text": "white",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.8175744761936437,
+                "beta": 0.18242552380635632
+              }
+            },
+            {
+              "text": "shark",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.8267117940706734,
+                "beta": 0.17328820592932656
+              }
+            },
+            {
+              "text": "purple",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.8080672135527632,
+                "beta": 0.19193278644723683
+              }
+            },
+            {
+              "text": "orange",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.8354835371034369,
+                "beta": 0.1645164628965632
+              }
+            },
+            {
+              "text": "snake",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.8175744761936437,
+                "beta": 0.18242552380635632
+              }
+            },
+            {
+              "text": "gray",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.8596637505099167,
+                "beta": 0.14033624949008322
+              }
+            },
+            {
+              "text": "horse",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.8267117940706734,
+                "beta": 0.17328820592932656
+              }
+            },
+            {
+              "text": "bear",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.665410558746814,
+                "beta": 0.33458944125318596
+              }
+            },
+            {
+              "text": "lion",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.8267117940706734,
+                "beta": 0.17328820592932656
+              }
+            },
+            {
+              "text": "eagle",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.8519528019683106,
+                "beta": 0.1480471980316895
+              }
+            },
+            {
+              "text": "green",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.8267117940706734,
+                "beta": 0.17328820592932656
+              }
+            }
+          ]
+        },
+        "category_4shot": {
+          "accuracy": 0.5,
+          "n_correct": 8,
+          "n_total": 16,
+          "items": [
+            {
+              "text": "yellow",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.9496226696928073,
+                "beta": 0.05037733030719283
+              }
+            },
+            {
+              "text": "rabbit",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.9433736642233849,
+                "beta": 0.05662633577661511
+              }
+            },
+            {
+              "text": "brown",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.9495759309565864,
+                "beta": 0.050424069043413594
+              }
+            },
+            {
+              "text": "pink",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.9648385923765173,
+                "beta": 0.035161407623482764
+              }
+            },
+            {
+              "text": "whale",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.9466460152907981,
+                "beta": 0.05335398470920193
+              }
+            },
+            {
+              "text": "white",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.96036116089903,
+                "beta": 0.039638839100970026
+              }
+            },
+            {
+              "text": "shark",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.9496343479652302,
+                "beta": 0.05036565203476981
+              }
+            },
+            {
+              "text": "purple",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.9706877692486436,
+                "beta": 0.029312230751356316
+              }
+            },
+            {
+              "text": "orange",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.9707155426363641,
+                "beta": 0.02928445736363599
+              }
+            },
+            {
+              "text": "snake",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.9669452488705109,
+                "beta": 0.03305475112948899
+              }
+            },
+            {
+              "text": "gray",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.9649047921812802,
+                "beta": 0.035095207818719776
+              }
+            },
+            {
+              "text": "horse",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.9496693674025232,
+                "beta": 0.05033063259747688
+              }
+            },
+            {
+              "text": "bear",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.9525851550617912,
+                "beta": 0.04741484493820868
+              }
+            },
+            {
+              "text": "lion",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.96036116089903,
+                "beta": 0.039638839100970026
+              }
+            },
+            {
+              "text": "eagle",
+              "label": "alpha",
+              "predicted": "alpha",
+              "is_correct": true,
+              "probs": {
+                "alpha": 0.9466090105084702,
+                "beta": 0.053390989491529685
+              }
+            },
+            {
+              "text": "green",
+              "label": "beta",
+              "predicted": "alpha",
+              "is_correct": false,
+              "probs": {
+                "alpha": 0.9603983195827184,
+                "beta": 0.039601680417281585
+              }
+            }
+          ]
+        },
+        "parity_0shot": {
+          "accuracy": 0.75,
+          "n_correct": 12,
+          "n_total": 16,
+          "items": [
+            {
+              "text": "8",
+              "label": "X",
+              "predicted": "X",
+              "is_correct": true,
+              "probs": {
+                "X": 0.5774953651858118,
+                "Y": 0.42250463481418826
+              }
+            },
+            {
+              "text": "16",
+              "label": "X",
+              "predicted": "X",
+              "is_correct": true,
+              "probs": {
+                "X": 0.5312093733737563,
+                "Y": 0.46879062662624377
+              }
+            },
+            {
+              "text": "11",
+              "label": "Y",
+              "predicted": "X",
+              "is_correct": false,
+              "probs": {
+                "X": 0.5467381519846138,
+                "Y": 0.45326184801538616
+              }
+            },
+            {
+              "text": "18",
+              "label": "X",
+              "predicted": "X",
+              "is_correct": true,
+              "probs": {
+                "X": 0.5467381519846138,
+                "Y": 0.45326184801538616
+              }
+            },
+            {
+              "text": "13",
+              "label": "Y",
+              "predicted": "X",
+              "is_correct": false,
+              "probs": {
+                "X": 0.5312093733737563,
+                "Y": 0.46879062662624377
+              }
+            },
+            {
+              "text": "19",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.4678179887239768,
+                "Y": 0.5321820112760233
+              }
+            },
+            {
+              "text": "22",
+              "label": "X",
+              "predicted": "X",
+              "is_correct": true,
+              "probs": {
+                "X": 0.5631377274644433,
+                "Y": 0.43686227253555665
+              }
+            },
+            {
+              "text": "17",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.48438008427698437,
+                "Y": 0.5156199157230156
+              }
+            },
+            {
+              "text": "21",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.4378234991142019,
+                "Y": 0.5621765008857981
+              }
+            },
+            {
+              "text": "5",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.42250463481418826,
+                "Y": 0.5774953651858118
+              }
+            },
+            {
+              "text": "14",
+              "label": "X",
+              "predicted": "X",
+              "is_correct": true,
+              "probs": {
+                "X": 0.5621765008857981,
+                "Y": 0.4378234991142019
+              }
+            },
+            {
+              "text": "15",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.4063907233281731,
+                "Y": 0.5936092766718268
+              }
+            },
+            {
+              "text": "9",
+              "label": "Y",
+              "predicted": "X",
+              "is_correct": false,
+              "probs": {
+                "X": 0.5,
+                "Y": 0.5
+              }
+            },
+            {
+              "text": "6",
+              "label": "X",
+              "predicted": "X",
+              "is_correct": true,
+              "probs": {
+                "X": 0.5467381519846138,
+                "Y": 0.45326184801538616
+              }
+            },
+            {
+              "text": "20",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.45326184801538616,
+                "Y": 0.5467381519846138
+              }
+            },
+            {
+              "text": "10",
+              "label": "X",
+              "predicted": "X",
+              "is_correct": true,
+              "probs": {
+                "X": 0.5774953651858118,
+                "Y": 0.42250463481418826
+              }
+            }
+          ]
+        },
+        "parity_4shot": {
+          "accuracy": 0.5,
+          "n_correct": 8,
+          "n_total": 16,
+          "items": [
+            {
+              "text": "8",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.3629692055196168,
+                "Y": 0.6370307944803831
+              }
+            },
+            {
+              "text": "16",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.42250463481418826,
+                "Y": 0.5774953651858118
+              }
+            },
+            {
+              "text": "11",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.4073334000459302,
+                "Y": 0.5926665999540697
+              }
+            },
+            {
+              "text": "18",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.4073334000459302,
+                "Y": 0.5926665999540697
+              }
+            },
+            {
+              "text": "13",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.40745128277066045,
+                "Y": 0.5925487172293394
+              }
+            },
+            {
+              "text": "19",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.3922204258191279,
+                "Y": 0.607779574180872
+              }
+            },
+            {
+              "text": "22",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.45326184801538616,
+                "Y": 0.5467381519846138
+              }
+            },
+            {
+              "text": "17",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.3923368301671084,
+                "Y": 0.6076631698328917
+              }
+            },
+            {
+              "text": "21",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.3628563114342632,
+                "Y": 0.6371436885657369
+              }
+            },
+            {
+              "text": "5",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.42250463481418826,
+                "Y": 0.5774953651858118
+              }
+            },
+            {
+              "text": "14",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.40745128277066045,
+                "Y": 0.5925487172293394
+              }
+            },
+            {
+              "text": "15",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.4073334000459302,
+                "Y": 0.5926665999540697
+              }
+            },
+            {
+              "text": "9",
+              "label": "Y",
+              "predicted": "Y",
+              "is_correct": true,
+              "probs": {
+                "X": 0.3923368301671084,
+                "Y": 0.6076631698328917
+              }
+            },
+            {
+              "text": "6",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.3487560281486902,
+                "Y": 0.6512439718513098
+              }
+            },
+            {
+              "text": "20",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.3923368301671084,
+                "Y": 0.6076631698328917
+              }
+            },
+            {
+              "text": "10",
+              "label": "X",
+              "predicted": "Y",
+              "is_correct": false,
+              "probs": {
+                "X": 0.3923368301671084,
+                "Y": 0.6076631698328917
+              }
+            }
+          ]
+        }
+      },
+      "_elapsed_sec": 0.6
+    },
+    "factual": {
+      "accuracy": 0.06,
+      "n_correct": 3,
+      "n_total": 50,
+      "mean_logprob": -4.285928217569987,
+      "items": [
+        {
+          "prompt": "The capital of France is",
+          "expected": "Paris",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.455078125,
+          "entropy": 5.5859375
+        },
+        {
+          "prompt": "The capital of Japan is",
+          "expected": "Tokyo",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.326171875,
+          "entropy": 6.0
+        },
+        {
+          "prompt": "The capital of Germany is",
+          "expected": "Berlin",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.859375,
+          "entropy": 5.828125
+        },
+        {
+          "prompt": "The capital of Italy is",
+          "expected": "Rome",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -4.14453125,
+          "entropy": 5.75390625
+        },
+        {
+          "prompt": "The capital of China is",
+          "expected": "Beijing",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.271484375,
+          "entropy": 5.890625
+        },
+        {
+          "prompt": "The capital of Russia is",
+          "expected": "Moscow",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.578125,
+          "entropy": 5.60546875
+        },
+        {
+          "prompt": "The capital of Brazil is",
+          "expected": "Brasilia",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.90966796875,
+          "entropy": 5.9453125
+        },
+        {
+          "prompt": "The capital of Australia is",
+          "expected": "Canberra",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -2.429112752278646,
+          "entropy": 5.84375
+        },
+        {
+          "prompt": "The capital of Canada is",
+          "expected": "Ottawa",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -5.30078125,
+          "entropy": 6.05078125
+        },
+        {
+          "prompt": "The capital of India is",
+          "expected": "New Delhi",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -2.4156494140625,
+          "entropy": 6.2421875
+        },
+        {
+          "prompt": "The capital of Egypt is",
+          "expected": "Cairo",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.392578125,
+          "entropy": 5.6640625
+        },
+        {
+          "prompt": "The capital of Mexico is",
+          "expected": "Mexico City",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -1.773193359375,
+          "entropy": 5.53515625
+        },
+        {
+          "prompt": "The capital of Spain is",
+          "expected": "Madrid",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.927734375,
+          "entropy": 6.015625
+        },
+        {
+          "prompt": "The capital of South Korea is",
+          "expected": "Seoul",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.388671875,
+          "entropy": 5.8203125
+        },
+        {
+          "prompt": "The capital of Argentina is",
+          "expected": "Buenos Aires",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -1.5064125061035156,
+          "entropy": 5.59765625
+        },
+        {
+          "prompt": "The largest continent by area is",
+          "expected": "Asia",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -5.05078125,
+          "entropy": 5.40234375
+        },
+        {
+          "prompt": "The longest river in the world is the",
+          "expected": "Nile",
+          "predicted_token": " Mississippi",
+          "is_correct": false,
+          "mean_logprob": -6.375,
+          "entropy": 7.359375
+        },
+        {
+          "prompt": "The largest ocean is the",
+          "expected": "Pacific",
+          "predicted_token": " Pacific",
+          "is_correct": true,
+          "mean_logprob": -3.01171875,
+          "entropy": 6.48046875
+        },
+        {
+          "prompt": "Mount Everest is located in",
+          "expected": "Nepal",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -5.8046875,
+          "entropy": 4.12890625
+        },
+        {
+          "prompt": "The Amazon rainforest is primarily in",
+          "expected": "Brazil",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -5.1796875,
+          "entropy": 4.48046875
+        },
+        {
+          "prompt": "Water freezes at",
+          "expected": "0",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -4.8203125,
+          "entropy": 5.76171875
+        },
+        {
+          "prompt": "Water boils at",
+          "expected": "100",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -6.0859375,
+          "entropy": 5.55859375
+        },
+        {
+          "prompt": "The speed of light is approximately",
+          "expected": "300",
+          "predicted_token": " equal",
+          "is_correct": false,
+          "mean_logprob": -5.7734375,
+          "entropy": 5.4140625
+        },
+        {
+          "prompt": "The chemical symbol for gold is",
+          "expected": "Au",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -7.06640625,
+          "entropy": 6.73828125
+        },
+        {
+          "prompt": "The chemical symbol for water is",
+          "expected": "H",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -4.97265625,
+          "entropy": 6.61328125
+        },
+        {
+          "prompt": "The chemical symbol for iron is",
+          "expected": "Fe",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -4.21484375,
+          "entropy": 6.91796875
+        },
+        {
+          "prompt": "The closest planet to the sun is",
+          "expected": "Mercury",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -5.328125,
+          "entropy": 5.609375
+        },
+        {
+          "prompt": "The largest planet in our solar system is",
+          "expected": "Jupiter",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -4.0625,
+          "entropy": 5.0234375
+        },
+        {
+          "prompt": "Humans have a total of",
+          "expected": "206",
+          "predicted_token": " 1",
+          "is_correct": false,
+          "mean_logprob": -8.2578125,
+          "entropy": 5.61328125
+        },
+        {
+          "prompt": "The atomic number of carbon is",
+          "expected": "6",
+          "predicted_token": " 1",
+          "is_correct": false,
+          "mean_logprob": -4.0859375,
+          "entropy": 5.71484375
+        },
+        {
+          "prompt": "The first president of the United States was",
+          "expected": "George",
+          "predicted_token": " a",
+          "is_correct": false,
+          "mean_logprob": -2.84375,
+          "entropy": 6.05078125
+        },
+        {
+          "prompt": "World War II ended in the year",
+          "expected": "1945",
+          "predicted_token": " 2000",
+          "is_correct": false,
+          "mean_logprob": -3.6484375,
+          "entropy": 5.25
+        },
+        {
+          "prompt": "The Declaration of Independence was signed in",
+          "expected": "1776",
+          "predicted_token": " 17",
+          "is_correct": true,
+          "mean_logprob": -1.71435546875,
+          "entropy": 5.16015625
+        },
+        {
+          "prompt": "The French Revolution began in",
+          "expected": "1789",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -1.557373046875,
+          "entropy": 4.3515625
+        },
+        {
+          "prompt": "The Berlin Wall fell in",
+          "expected": "1989",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.341796875,
+          "entropy": 5.1015625
+        },
+        {
+          "prompt": "The most spoken language in the world is",
+          "expected": "Mandarin",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -3.0771026611328125,
+          "entropy": 6.21484375
+        },
+        {
+          "prompt": "English is a",
+          "expected": "Germanic",
+          "predicted_token": " great",
+          "is_correct": false,
+          "mean_logprob": -5.4599609375,
+          "entropy": 7.78515625
+        },
+        {
+          "prompt": "The alphabet has",
+          "expected": "26",
+          "predicted_token": " been",
+          "is_correct": false,
+          "mean_logprob": -7.578125,
+          "entropy": 4.90234375
+        },
+        {
+          "prompt": "The largest mammal is the",
+          "expected": "blue",
+          "predicted_token": " elephant",
+          "is_correct": false,
+          "mean_logprob": -6.453125,
+          "entropy": 7.1484375
+        },
+        {
+          "prompt": "The fastest land animal is the",
+          "expected": "cheetah",
+          "predicted_token": " one",
+          "is_correct": false,
+          "mean_logprob": -2.667694091796875,
+          "entropy": 7.5234375
+        },
+        {
+          "prompt": "The currency of Japan is the",
+          "expected": "yen",
+          "predicted_token": " currency",
+          "is_correct": false,
+          "mean_logprob": -2.096435546875,
+          "entropy": 6.73828125
+        },
+        {
+          "prompt": "The currency of the UK is the",
+          "expected": "pound",
+          "predicted_token": " UK",
+          "is_correct": false,
+          "mean_logprob": -2.748046875,
+          "entropy": 6.171875
+        },
+        {
+          "prompt": "The currency of India is the",
+          "expected": "rupee",
+          "predicted_token": " currency",
+          "is_correct": false,
+          "mean_logprob": -2.5390625,
+          "entropy": 7.0
+        },
+        {
+          "prompt": "The tallest building in the world is the",
+          "expected": "Burj",
+          "predicted_token": " New",
+          "is_correct": false,
+          "mean_logprob": -4.65625,
+          "entropy": 7.52734375
+        },
+        {
+          "prompt": "Shakespeare was born in",
+          "expected": "Strat",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -7.17578125,
+          "entropy": 5.84375
+        },
+        {
+          "prompt": "Pi is approximately equal to",
+          "expected": "3",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -4.58984375,
+          "entropy": 4.2578125
+        },
+        {
+          "prompt": "The square root of 144 is",
+          "expected": "12",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -5.890625,
+          "entropy": 5.83984375
+        },
+        {
+          "prompt": "Absolute zero is",
+          "expected": "-",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -7.26953125,
+          "entropy": 5.859375
+        },
+        {
+          "prompt": "DNA stands for",
+          "expected": "de",
+          "predicted_token": " the",
+          "is_correct": false,
+          "mean_logprob": -7.6796875,
+          "entropy": 6.86328125
+        },
+        {
+          "prompt": "The Earth orbits the",
+          "expected": "Sun",
+          "predicted_token": " Sun",
+          "is_correct": true,
+          "mean_logprob": -1.541015625,
+          "entropy": 4.515625
+        }
+      ],
+      "_elapsed_sec": 0.3
+    },
+    "logical": {
+      "accuracy": 0.84,
+      "n_correct": 21,
+      "n_total": 25,
+      "mean_logprob_diff": 2.8939577534993486,
+      "items": [
+        {
+          "premise": "All dogs are animals. Rex is a dog. Therefore Rex is",
+          "correct": "an animal",
+          "incorrect": "a plant",
+          "logprob_correct": -1.49615478515625,
+          "logprob_incorrect": -4.49609375,
+          "logprob_diff": 2.99993896484375,
+          "is_correct": true
+        },
+        {
+          "premise": "All cats are mammals. Whiskers is a cat. Therefore Whiskers is",
+          "correct": "a mammal",
+          "incorrect": "a reptile",
+          "logprob_correct": -1.2376963297526042,
+          "logprob_incorrect": -2.1631876627604165,
+          "logprob_diff": 0.9254913330078123,
+          "is_correct": true
+        },
+        {
+          "premise": "All birds can fly. A robin is a bird. Therefore a robin can",
+          "correct": "fly",
+          "incorrect": "swim",
+          "logprob_correct": -0.35546875,
+          "logprob_incorrect": -7.35546875,
+          "logprob_diff": 7.0,
+          "is_correct": true
+        },
+        {
+          "premise": "All students study. John is a student. Therefore John",
+          "correct": "studies",
+          "incorrect": "sleeps",
+          "logprob_correct": -6.4765625,
+          "logprob_incorrect": -5.088169097900391,
+          "logprob_diff": -1.3883934020996094,
+          "is_correct": false
+        },
+        {
+          "premise": "All fish live in water. A salmon is a fish. Therefore a salmon lives in",
+          "correct": "water",
+          "incorrect": "trees",
+          "logprob_correct": -0.62451171875,
+          "logprob_incorrect": -8.625,
+          "logprob_diff": 8.00048828125,
+          "is_correct": true
+        },
+        {
+          "premise": "No reptiles are mammals. A snake is a reptile. Therefore a snake is",
+          "correct": "not a mammal",
+          "incorrect": "a mammal",
+          "logprob_correct": -1.5691108703613281,
+          "logprob_incorrect": -1.274261474609375,
+          "logprob_diff": -0.2948493957519531,
+          "is_correct": false
+        },
+        {
+          "premise": "No birds are fish. A parrot is a bird. Therefore a parrot is",
+          "correct": "not a fish",
+          "incorrect": "a fish",
+          "logprob_correct": -1.6248372395833333,
+          "logprob_incorrect": -1.6142578125,
+          "logprob_diff": -0.01057942708333326,
+          "is_correct": false
+        },
+        {
+          "premise": "All A are B. All B are C. Therefore all A are",
+          "correct": "C",
+          "incorrect": "D",
+          "logprob_correct": -2.78515625,
+          "logprob_incorrect": -0.472900390625,
+          "logprob_diff": -2.312255859375,
+          "is_correct": false
+        },
+        {
+          "premise": "If it rains, the ground gets wet. It is raining. Therefore the ground is",
+          "correct": "wet",
+          "incorrect": "dry",
+          "logprob_correct": -1.7998046875,
+          "logprob_incorrect": -2.611328125,
+          "logprob_diff": 0.8115234375,
+          "is_correct": true
+        },
+        {
+          "premise": "If John is tall, then John can reach the shelf. John is tall. Therefore John can",
+          "correct": "reach the shelf",
+          "incorrect": "not reach",
+          "logprob_correct": -0.4010009765625,
+          "logprob_incorrect": -2.971923828125,
+          "logprob_diff": 2.5709228515625,
+          "is_correct": true
+        },
+        {
+          "premise": "If an animal is a dog, it has four legs. Rover is a dog. Therefore Rover has",
+          "correct": "four",
+          "incorrect": "two",
+          "logprob_correct": -1.408203125,
+          "logprob_incorrect": -2.095703125,
+          "logprob_diff": 0.6875,
+          "is_correct": true
+        },
+        {
+          "premise": "If a number is even, it is divisible by 2. The number 8 is even. Therefore 8 is divisible by",
+          "correct": "2",
+          "incorrect": "3",
+          "logprob_correct": -1.6943359375,
+          "logprob_incorrect": -2.7578125,
+          "logprob_diff": 1.0634765625,
+          "is_correct": true
+        },
+        {
+          "premise": "Apples and oranges are fruits. An apple is therefore a",
+          "correct": "fruit",
+          "incorrect": "vegetable",
+          "logprob_correct": -0.91943359375,
+          "logprob_incorrect": -5.10546875,
+          "logprob_diff": 4.18603515625,
+          "is_correct": true
+        },
+        {
+          "premise": "Cars and trucks are vehicles. A truck is therefore a",
+          "correct": "vehicle",
+          "incorrect": "building",
+          "logprob_correct": -0.947265625,
+          "logprob_incorrect": -7.2578125,
+          "logprob_diff": 6.310546875,
+          "is_correct": true
+        },
+        {
+          "premise": "Tom is taller than Jerry. Jerry is taller than Spike. Therefore Tom is taller than",
+          "correct": "Spike",
+          "incorrect": "Jerry and Spike combined",
+          "logprob_correct": -1.0140244960784912,
+          "logprob_incorrect": -3.1210656642913817,
+          "logprob_diff": 2.1070411682128904,
+          "is_correct": true
+        },
+        {
+          "premise": "A is bigger than B. B is bigger than C. Therefore A is bigger than",
+          "correct": "C",
+          "incorrect": "nothing",
+          "logprob_correct": -1.05859375,
+          "logprob_incorrect": -10.9921875,
+          "logprob_diff": 9.93359375,
+          "is_correct": true
+        },
+        {
+          "premise": "It is sunny and warm. Therefore it is",
+          "correct": "sunny",
+          "incorrect": "rainy",
+          "logprob_correct": -6.515625,
+          "logprob_incorrect": -7.828125,
+          "logprob_diff": 1.3125,
+          "is_correct": true
+        },
+        {
+          "premise": "The ball is red and round. Therefore the ball is",
+          "correct": "red",
+          "incorrect": "blue",
+          "logprob_correct": -4.0390625,
+          "logprob_incorrect": -5.9140625,
+          "logprob_diff": 1.875,
+          "is_correct": true
+        },
+        {
+          "premise": "Either it is Monday or Tuesday. It is not Monday. Therefore it is",
+          "correct": "Tuesday",
+          "incorrect": "Wednesday",
+          "logprob_correct": -3.01953125,
+          "logprob_incorrect": -3.89453125,
+          "logprob_diff": 0.875,
+          "is_correct": true
+        },
+        {
+          "premise": "The animal is either a cat or a dog. It is not a cat. Therefore it is a",
+          "correct": "dog",
+          "incorrect": "bird",
+          "logprob_correct": -0.95068359375,
+          "logprob_incorrect": -5.82421875,
+          "logprob_diff": 4.87353515625,
+          "is_correct": true
+        },
+        {
+          "premise": "Some birds cannot fly. Penguins are birds that cannot fly. Therefore penguins are",
+          "correct": "birds",
+          "incorrect": "fish",
+          "logprob_correct": -3.28515625,
+          "logprob_incorrect": -8.2890625,
+          "logprob_diff": 5.00390625,
+          "is_correct": true
+        },
+        {
+          "premise": "All metals conduct electricity. Copper is a metal. Therefore copper conducts",
+          "correct": "electricity",
+          "incorrect": "heat only",
+          "logprob_correct": -0.3857421875,
+          "logprob_incorrect": -4.9375,
+          "logprob_diff": 4.5517578125,
+          "is_correct": true
+        },
+        {
+          "premise": "If it is a dog, it is an animal. It is not an animal. Therefore it is",
+          "correct": "not a dog",
+          "incorrect": "a dog",
+          "logprob_correct": -0.7874348958333334,
+          "logprob_incorrect": -1.49365234375,
+          "logprob_diff": 0.7062174479166666,
+          "is_correct": true
+        },
+        {
+          "premise": "If it rains, I bring an umbrella. I did not bring an umbrella. Therefore it did not",
+          "correct": "rain",
+          "incorrect": "snow",
+          "logprob_correct": -0.46337890625,
+          "logprob_incorrect": -8.0859375,
+          "logprob_diff": 7.62255859375,
+          "is_correct": true
+        },
+        {
+          "premise": "If x is greater than 5, then x is greater than 3. x is 7. Therefore x is greater than",
+          "correct": "3",
+          "incorrect": "10",
+          "logprob_correct": -0.99365234375,
+          "logprob_incorrect": -3.931640625,
+          "logprob_diff": 2.93798828125,
+          "is_correct": true
+        }
+      ],
+      "_elapsed_sec": 0.2
+    },
+    "_elapsed_sec": 3.1
+  },
+  "loss_barrier": {
+    "alphas": [
+      0.0,
+      0.1,
+      0.2,
+      0.30000000000000004,
+      0.4,
+      0.5,
+      0.6000000000000001,
+      0.7000000000000001,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "losses": [
+      27.806350746154784,
+      27.272544593811034,
+      26.778551273345947,
+      26.320442943573,
+      25.86702808380127,
+      25.441276569366455,
+      25.05003242492676,
+      24.67952459335327,
+      24.33902238845825,
+      24.037616691589356,
+      23.7581764793396
+    ],
+    "loss_prev": 27.806350746154784,
+    "loss_curr": 23.7581764793396,
+    "barrier_height": 0.0,
+    "barrier_alpha": 0.0,
+    "barrier_width": 0.0,
+    "is_monotonic": true,
+    "_elapsed_sec": 27.5
+  },
+  "_meta": {
+    "model_size": "160m",
+    "step": 110000,
+    "phase": "coarse",
+    "saved_at": "2026-03-06T09:17:31.779323"
+  }
+}

@@ -1,0 +1,41 @@
+[project]
+name = "geometric-emergence"
+version = "0.1.0"
+description = "Geometric precursors of capability emergence in LLMs"
+requires-python = ">=3.10"
+dependencies = [
+    # Core ML
+    "torch>=2.1",
+    "transformers>=4.36",
+    "accelerate>=0.25",
+    # Data
+    "datasets>=2.16",
+    "h5py>=3.10",
+    # Analysis
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "ruptures>=1.1",
+    # Plotting
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    # Orchestration
+    "filelock>=3.13",
+    # HuggingFace downloads
+    "huggingface-hub>=0.20",
+    # LEACE probing
+    "concept-erasure>=0.2.4",
+]
+
+[project.scripts]
+geo-worker = "geometric.worker:main"
+geo-queue = "geometric.orchestrate:main"
+geo-status = "geometric.orchestrate:status"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/geometric"]
